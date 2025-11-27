@@ -28,6 +28,7 @@ This project helps in understanding how to:
 - Implement sorting and searching techniques
 - Build structured and modular Java applications
 
-## Usage
-This project can be used as a learning tool to understand basic file handling, object management, and collection-based operations in Java.
+## Author
+**Ishika Banga**
+
 
